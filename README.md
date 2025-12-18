@@ -126,7 +126,7 @@ Communication via HTTPS REST APIs
 
 ## 👨‍💻 Author
 
-Venkata Prasad  
+Sandhya Korimi  
 Full Stack Developer | Machine Learning Enthusiast  
 
 GitHub: https://github.com/venkataprasad2024  
